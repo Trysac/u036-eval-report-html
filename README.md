@@ -54,10 +54,6 @@ Limits: `created` must carry a UTC offset; NaN and Infinity, boolean numbers, du
 
 Exit codes: `0` report written; `2` input or usage error (an empty folder is an input error; an existing output file is left untouched).
 
-## Why not Grafana or a notebook?
-
-The specification does not name a best-known alternative, so this section is omitted.
-
 ## Documentation
 
 - [Architecture](docs/ARCHITECTURE.md)

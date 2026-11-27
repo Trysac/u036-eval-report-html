@@ -1,7 +1,6 @@
 # eval-report-html
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-eval-report-html)](https://pypi.org/project/trysac-eval-report-html/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-eval-report-html)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u036-eval-report-html/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u036-eval-report-html/actions/workflows/ci.yml)
 
 Generate one self-contained, script-free static HTML report from evaluation result JSON files, with per-run tables and SVG trend lines.
@@ -12,10 +11,12 @@ Evaluation results end up as JSON files in CI artifacts that nobody opens, and t
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-eval-report-html
+pip install "git+https://github.com/Trysac/u036-eval-report-html"
 # or
-uv add trysac-eval-report-html
+uv add "git+https://github.com/Trysac/u036-eval-report-html"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
